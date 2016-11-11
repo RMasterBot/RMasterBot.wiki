@@ -24,7 +24,7 @@ Bot is a inheritance of Request.
 * convertLastAccessInMilliseconds
 * standalone
 
-## Methods:
+## Methods
 * bool isStandalone()
 * string getName()
 * void setName(**string** name)
@@ -49,3 +49,7 @@ Bot is a inheritance of Request.
 * bool isUserAccessTokenCompatibleWithCurrentConfiguration(**string** user)
 * bool isAccessTokenSetted()
 * void download(**string** url, **string** destination, **function** callback, **int** countAttempt)
+* int getDefaultRemainingRequest(**string** url)
+* int getDefaultRemainingTime(**string** url)
+* int getRemainingRequestsFromResult(**object** resultFromRequest) -> TO IMPLEMENT
+* void updateRemainingRequests(**object** resultFromRequest, **mixed|undefiend,string,array**urls)
