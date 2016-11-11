@@ -1,4 +1,4 @@
-# Node module
+# NPM
 ```
 npm install rmasterbot
 ```
