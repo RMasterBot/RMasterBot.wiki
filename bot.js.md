@@ -52,4 +52,21 @@ Bot is a inheritance of Request.
 * int getDefaultRemainingRequest(**string** url)
 * int getDefaultRemainingTime(**string** url)
 * int getRemainingRequestsFromResult(**object** resultFromRequest) -> TO IMPLEMENT
-* void updateRemainingRequests(**object** resultFromRequest, **mixed|undefiend,string,array**urls)
+* void updateRemainingRequests(**object** resultFromRequest, **mixed|undefined,string,array**urls)
+* object getCurrentRateLimitFile()
+* array getCurrentRateLimit()
+* void saveCurrentRateLimit(**array** rateLimits)
+* bool hasRemainingRequests()
+* bool hasRemainingRequestsFor(**array** urls)
+* array countRemainingRequestsFor(**array** urls)
+* void loadModels()
+* bool isFileExist()
+* exception RError(**string** code, **string** message, **mixed** args...)
+* int arrayMin(**array** array)
+* string getPrivateJobFile(**string** job)
+* string getJobFile(**string** job)
+* void formatNewAccessToken(**object** accessTokenData, **string** scopes, **function** callback)
+* string getAccessTokenFromAccessTokenData(**object** accessTokenData) -> TO IMPLEMENT
+* string getTypeAccessTokenFromAccessTokenData(**object** accessTokenData) -> TO IMPLEMENT
+* void getUserForNewAccessToken(**object** accessTokenData, **function** callback) -> TO IMPLEMENT
+* void saveNewAccessToken(**object** accessTokenData)
