@@ -7,11 +7,11 @@ node job <application> <job_name> [options]   launch job given
 ```
 
 ## Global Options
-| Argument               | Description                                    |
-| ---------------------- | :----------------------------------------------|
-| -a --app <app_name>    | use specific app by using name defined in conf |
-| -u --user <user_name>  | use specific user access_token                 |
-| -o --output <filepath> | save the output in a file                      |
+| Argument                        | Description                                    |
+| ------------------------------- | :----------------------------------------------|
+| -a OR --app ```<app_name>```    | use specific app by using name defined in conf |
+| -u OR --user ```<user_name>```  | use specific user access_token                 |
+| -o OR --output ```<filepath>``` | save the output in a file                      |
 
 ## Options
 | Argument      | Description                                    |
