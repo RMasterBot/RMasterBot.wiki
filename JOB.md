@@ -21,6 +21,6 @@ node job <application> <job_name> [options]   launch job given
 | options       | different depending on job                     |
 
 ## Informations
-Job name is filename without .js.  
-Folder scan priority is private_jobs then jobs.  
-If you show help when you give application and job argument it will retreive the help of the job if found.  
+* Job name is filename without .js.  
+* Folder scan priority is private_jobs then jobs.  
+* If you show help when you give application and job argument it will retreive the help of the job if found.  
