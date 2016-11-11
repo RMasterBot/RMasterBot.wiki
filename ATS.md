@@ -1,13 +1,9 @@
 # Access Token Server
-
-## Description
 Launch server for retreiving user's access_token for app.
 
 ## Usage
 ```
 node ats <application> <app_name>
-```
-```
 node ats <application> <app_name> [port] [scopes]
 ```
 
