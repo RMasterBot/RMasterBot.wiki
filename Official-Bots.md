@@ -1,1 +1,1 @@
-* Pinterest
+* [Pinterest](https://github.com/rancoud/RMBPinterest)
