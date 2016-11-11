@@ -74,3 +74,6 @@ Bot is a inheritance of Request.
 * string getTypeAccessTokenFromAccessTokenData(**object** accessTokenData) -> TO IMPLEMENT
 * void getUserForNewAccessToken(**object** accessTokenData, **function** callback) -> TO IMPLEMENT
 * void saveNewAccessToken(**object** accessTokenData)
+
+## module.exports
+Bot
