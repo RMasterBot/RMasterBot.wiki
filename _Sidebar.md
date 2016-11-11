@@ -1,4 +1,7 @@
 #### [[Home]]
+* [[Installation]]
+  * [NPM](../Installation#npm)
+  * [Standalone](../Installation#standalone)
 
 #### [[Developer]]
 
