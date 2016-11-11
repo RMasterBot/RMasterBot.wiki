@@ -27,25 +27,25 @@ Bot is a inheritance of Request.
 ## Methods:
 * bool isStandalone()
 * string getName()
-* void setName(string)
+* void setName(**string** name)
 * string getFolder()
-* void setFolder(string)
+* void setFolder(**string** folder)
 * string getCurrentConfigurationName()
-* void setCurrentConfiguration(object)
+* void setCurrentConfiguration(**object** configuration)
 * object getCurrentConfiguration()
-* void setAllConfigurations(array)
+* void setAllConfigurations(**array** configurations)
 * array getAllConfigurations()
-* void useConfigurationByName(string)
-* object getUserAccessTokenFileByUser(string)
-* void loadUserAccessTokenByUser(string)
+* void useConfigurationByName(**string** configurationName)
+* object getUserAccessTokenFileByUser(**string** user)
+* void loadUserAccessTokenByUser(**string** user)
 * string getCurrentAccessToken()
-* void setCurrentAccessToken(string)
+* void setCurrentAccessToken(**string** accessToken)
 * void enableModels()
 * void disableModels()
-* void setAccessToken(object)
+* void setAccessToken(**object** accessToken)
 * string getAccessTokenUrl() -> TO IMPLEMENT
-* string extractResponseDataForAccessToken(object) -> TO IMPLEMENT
-* void requestAccessToken(string, callback) -> TO IMPLEMENT
-* bool isUserAccessTokenCompatibleWithCurrentConfiguration(string)
+* string extractResponseDataForAccessToken(**object** req) -> TO IMPLEMENT
+* void requestAccessToken(**string** responseData, **function** callback) -> TO IMPLEMENT
+* bool isUserAccessTokenCompatibleWithCurrentConfiguration(**string** user)
 * bool isAccessTokenSetted()
-* void download(<string> url, <string> destination, <function> callback, <int> countAttempt)
+* void download(**string** url, **string** destination, **function** callback, **int** countAttempt)
