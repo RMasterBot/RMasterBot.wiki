@@ -1,4 +1,4 @@
-* bot.js
-* locale.js
-* request.js
-* rerror.js
+* [[bot.js]]
+* [[locale.js]]
+* [[request.js]]
+* [[rerror.js]]
