@@ -1,3 +1,7 @@
+# Description
+The base of all the bot for managing rate limits, configurations, access tokens.  
+It's contains functions to implement if you want to use them.  
+
 # Class
 Bot is the name of this class.  
 Bot is a inheritance of Request.  
