@@ -1,7 +1,7 @@
 #### [[Home]]
 * [[Installation]]
-  * [NPM](../Installation#npm)
-  * [Standalone](../Installation#standalone)
+  * [NPM](../wiki/Installation#npm)
+  * [Standalone](../wiki/Installation#standalone)
 
 #### [[Services]]
 * [[ATS]]
