@@ -24,21 +24,21 @@ defaultValues = {
   };
 ```
 ## Methods
-* string checkParameterMethodForRequestApi(**object** parameters)
-* string checkParameterPathForRequestApi(**object** parameters)
-* string checkParameterHostnameForRequestApi(**object** parameters)
-* int checkParameterPortForRequestApi(**object** parameters)
-* string checkParameterHeadersForRequestApi(**object** parameters)
-* string checkParameterGetForRequestApi(**object** parameters)
-* string checkParameterPostForRequestApi(**object** parameters)
-* array checkParameterFilesForRequestApi(**object** parameters)
-* string checkParameterAuthForRequestApi(**object** parameters)
-* string checkParameterHttpModuleForRequestApi(**object** parameters)
-* object formatParametersForRequestApi(**object** parameters)
+* string checkParameterMethodForRequest(**object** parameters)
+* string checkParameterPathForRequest(**object** parameters)
+* string checkParameterHostnameForRequest(**object** parameters)
+* int checkParameterPortForRequest(**object** parameters)
+* string checkParameterHeadersForRequest(**object** parameters)
+* string checkParameterGetForRequest(**object** parameters)
+* string checkParameterPostForRequest(**object** parameters)
+* array checkParameterFilesForRequest(**object** parameters)
+* string checkParameterAuthForRequest(**object** parameters)
+* string checkParameterHttpModuleForRequest(**object** parameters)
+* object formatParametersForRequest(**object** parameters)
 * string transformParameterGet(**object** values)
 * string transformParameterHeader(**object** values)
-* void requestApi(**object** parameters, **function** callback)
-* exception RError()
+* void request(**object** parameters, **function** callback)
+* RError RError()
 
 ## module.exports
 Request
